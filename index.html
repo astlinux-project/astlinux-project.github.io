@@ -12,9 +12,9 @@
 </head>
 <body>
 <!-- Install ISOs
-https://astlinux-project.org/mirror/downloads/iso/astlinux-1.5.14-genx86_64-vm.iso
-https://astlinux-project.org/mirror/downloads/iso/astlinux-1.5.14-genx86_64.iso
-https://astlinux-project.org/mirror/downloads/iso/astlinux-1.5.14-genx86_64-serial.iso
+https://astlinux-project.org/mirror/downloads/iso/astlinux-1.5.15-genx86_64-vm.iso
+https://astlinux-project.org/mirror/downloads/iso/astlinux-1.5.15-genx86_64.iso
+https://astlinux-project.org/mirror/downloads/iso/astlinux-1.5.15-genx86_64-serial.iso
 https://astlinux-project.org/mirror/downloads/iso/sha256
 -->
 <table class="headerTable"><tr>
@@ -39,14 +39,14 @@ https://astlinux-project.org/mirror/downloads/iso/sha256
 
 <tr class="dtrow0">
 <td class="statusText" style="text-align: right; font-weight: bold;">AstLinux Release Version:</td>
-<td style="text-align: left;">1.5.14</td>
+<td style="text-align: left;">1.5.15</td>
 <td style="text-align: center;" colspan="2">
 &nbsp;
 </td></tr>
 
 <tr class="dtrow1">
 <td class="statusText" style="text-align: right; font-weight: bold;">Release Date:</td>
-<td style="text-align: left;">2026-06-30</td>
+<td style="text-align: left;">2026-09-30</td>
 <td style="text-align: center;" colspan="2">
 After over 21 years (2026-03-01), AstLinux is considered deprecated.
 </td></tr>
@@ -54,7 +54,7 @@ After over 21 years (2026-03-01), AstLinux is considered deprecated.
 <tr class="dtrow0">
 <td class="statusText" style="text-align: right; font-weight: bold;">Changes:</td>
 <td style="text-align: left;">
-<a class="headerText" href="https://raw.githubusercontent.com/astlinux-project/astlinux/1.5.14/docs/ChangeLog.txt" target="_blank">
+<a class="headerText" href="https://raw.githubusercontent.com/astlinux-project/astlinux/1.5.15/docs/ChangeLog.txt" target="_blank">
 ChangeLog</a></td>
 <td style="text-align: center;" colspan="2">
 New AstLinux installations are no longer recommended.
@@ -62,7 +62,7 @@ New AstLinux installations are no longer recommended.
 
 <tr class="dtrow1">
 <td class="statusText" style="text-align: right; font-weight: bold;">Asterisk Versions:</td>
-<td style="text-align: left;">18.26.4, 20.20.1</td>
+<td style="text-align: left;">18.26.4, 20.21.0</td>
 <td style="text-align: center;" colspan="2">
 &nbsp;
 </td></tr>
@@ -90,62 +90,64 @@ AstLinux's framework allows integrators and developers to deploy solutions that 
 
 <h2>Release Notes:</h2>
 <p>
-AstLinux 1.5.14 Highlights:
+AstLinux 1.5.15 Highlights:
 </p>
 <ul class="listText">
-<li>Linux Kernel 5.10.258-cip74, security and bug fixes
+<li>Linux Kernel 5.10.268-cip77, security and bug fixes
 </li>
-<li>RUNNIX, version bump to runnix-0.6.26
+<li>RUNNIX, version bump to runnix-0.6.27, with Linux Kernel 5.10.268-cip77
 </li>
-<li>OpenSSL, version 1.1.1w, security fixes: CVE-2026-28387, CVE-2026-28388, CVE-2026-28389, CVE-2026-28390,
-CVE-2026-7383, CVE-2026-9076, CVE-2026-34180, CVE-2026-42766, CVE-2026-45447
+<li>OpenSSH, version 8.4p1, security fixes: CVE-2025-61984, CVE-2025-61985, CVE-2026-35388, CVE-2026-35385, CVE-2026-35387, CVE-2026-35414, CVE-2026-35386
 </li>
-<li>WireGuard, wireguard-tools, version bump to 1.0.20260223
+<li>OpenVPN, version 2.4.12, security fixes: CVE-2026-35058, CVE-2026-40215
 </li>
-<li>strongSwan, version 5.5.3, security fixes: CVE-2026-25075, CVE-2026-35330, CVE-2026-35333, CVE-2026-35332, CVE-2026-35329,
-CVE-2026-35331, CVE-2026-35334, CVE-2026-47895
+<li>strongSwan, version 5.5.3, security fixes: CVE-2026-78123, CVE-2026-78124, CVE-2026-78126, CVE-2026-78127, CVE-2026-78129,
+CVE-2026-78130, CVE-2026-78131, CVE-2026-78132, CVE-2026-78134
 </li>
-<li>libcurl (curl) version bump to 8.17.0, disable smb/smbs support, security fix: CVE-2025-11563 (wcurl)
+<li>libcurl (curl) version 8.17.0, security fixes: CVE-2025-14524, CVE-2025-14819, CVE-2026-1965, CVE-2026-3783, CVE-2026-3784, CVE-2026-4873,
+CVE-2026-5545, CVE-2026-6253, CVE-2026-6429
 </li>
-<li>libpng, version bump to 1.6.58, security fixes: CVE-2026-33416, CVE-2026-33636, CVE-2026-34757
+<li>libpcap, version bump to 1.10.7, security fixes: CVE-2026-0799, CVE-2026-31912, CVE-2026-31911, CVE-2026-6244, CVE-2026-6554, CVE-2026-18313, CVE-2026-18238
 </li>
-<li>libsodium, version bump to 1.0.22
+<li>libxml2, version bump to 2.15.4, security fixes
 </li>
-<li>libsrtp, version bump to 2.8.0
+<li>acme-client, version 2.9.0, add patch to change default renew to 35 days
 </li>
-<li>libxml2, version bump to 2.15.3, security fixes: CVE-2025-27113, CVE-2025-32414, CVE-2025-32415, CVE-2025-49794, CVE-2025-49795,
-CVE-2025-49796, CVE-2026-1757, CVE-2026-0989, CVE-2026-0990, CVE-2026-0992
+<li>chrony, version bump to 4.9
 </li>
-<li>beep, version bump to 1.4.12, supports /dev/input/by-path/platform-pcspkr-event-spkr
+<li>expat, version bump to 2.8.4, security fix: CVE-2026-72522, CVE-2026-66046, CVE-2026-76641, CVE-2026-76956, CVE-2026-76957
 </li>
-<li>dnsmasq, version bump to 2.93, security fixes: CVE-2026-2291, CVE-2026-4890, CVE-2026-4891, CVE-2026-4892, CVE-2026-4893, CVE-2026-5172
+<li>htop, version bump to 3.5.3, security fix: CVE-2024-37676
 </li>
-<li>expat, version bump to 2.8.2, security fixes: CVE-2026-32776, CVE-2026-32777, CVE-2026-32778, CVE-2026-41080, CVE-2026-45186,
-CVE-2026-50219, CVE-2026-56131, CVE-2026-56132, CVE-2026-564[03-12]
+<li>jansson, version bump to 2.15.1
 </li>
-<li>iperf3, version bump to 3.21
+<li>jitterentropy-rngd, version bump to 1.3.2
 </li>
-<li>jitterentropy-rngd, version bump to 1.3.1
+<li>Monit, version bump to 6.0.0
 </li>
-<li>sqlite, version bump to 3.53.2, fixes the rare WAL-reset database corruption bug
+<li>msmtp, version bump to 1.8.34
 </li>
-<li>stunnel, version bump to 5.78
+<li>pcre2, version bump to 10.48, security fixes
 </li>
-<li>unbound, version bump to 1.25.1, security fixes: CVE-2026-33278, CVE-2026-42944, CVE-2026-42959, CVE-2026-32792, CVE-2026-40622, CVE-2026-41292,
-CVE-2026-42534, CVE-2026-42923, CVE-2026-42960, CVE-2026-44390, CVE-2026-44608
+<li>php, version 7.2.34, add security fixes: CVE-2026-7568, CVE-2026-14355
 </li>
-<li>unionfs (fuse), version 3.7, compile with -DDISABLE_AT to fix chmod issue
+<li>rsync, version bump to 3.5.0, security fixes: 33 CVE-2026-nnnnn
 </li>
-<li>ca-certificates, update trusted root certificates 2026-05-14
+<li>screen, version 5.0.2, security fixes
 </li>
-<li>mac2vendor, oui.txt database snapshot 2026-06-06
+<li>sngrep, version bump to 1.8.4
 </li>
-<li>Time Zone Database update, tzdata2026a and php-timezonedb-2026.1
+<li>sqlite, version bump to 3.53.4
 </li>
-<li>Asterisk 18.26.4, backport applicable security fixes from Asterisk 20.20.1: CVE-2026-57188, CVE-2026-57189,
-CVE-2026-57198, CVE-2026-57194, CVE-2026-57195, CVE-2026-57199
+<li>stunnel, version bump to 5.80, security fixes: CVE-2026-70367, CVE-2026-70368
 </li>
-<li>Asterisk 20.20.1, pjsip version bump to 2.17
+<li>unbound, version bump to 1.26.1, security fixes: 33 CVE-2026-nnnnn
+</li>
+<li>ca-certificates, update trusted root certificates 2026-08-13
+</li>
+<li>mac2vendor, oui.txt database snapshot 2026-09-16
+</li>
+<li>Time Zone Database update, tzdata2026d and php-timezonedb-2026.4
 </li>
 <li>Asterisk 'ast18se-firmware-1.x' is the last Asterisk 18.x "Legacy" version,
 built --without-pjproject and --without-dahdi
